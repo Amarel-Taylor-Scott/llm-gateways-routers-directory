@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this curated directory or CLI in your research or workflow, please cite it as below."
+title: "LLM Gateways & Routers Directory"
+type: software
+version: "1.0.0"
+date-released: "2026-12-10"
+license: "MIT"
+repository-code: "https://github.com/Amarel-Taylor-Scott/llm-gateways-routers-directory"
+url: "https://github.com/Amarel-Taylor-Scott/llm-gateways-routers-directory"
+authors:
+  - family-names: "Amarel"
+    given-names: "Taylor"
+    affiliation: "Teleion Labs Incorporated"
+    email: "taylor@teleionlabs.com"
+abstract: "Curated directory of LLM gateways, proxies & routers (open-source and managed) with a stdlib CLI."
+keywords:
+  - llm-gateway
+  - model-routing
+  - ai-infrastructure
+  - curated-list
+  - directory
