@@ -1,0 +1,17 @@
+# LLM Gateways & Routers Directory
+
+> Pure-stdlib curated, machine-readable directory and CLI (`gateway-dir`) for open-source and managed LLM gateways, proxies, and multi-provider routers.
+
+## Primary Files
+
+- README (generated): https://github.com/Amarel-Taylor-Scott/llm-gateways-routers-directory/blob/main/README.md
+- Registry Data: https://github.com/Amarel-Taylor-Scott/llm-gateways-routers-directory/blob/main/data.py
+- CLI Entry Point: https://github.com/Amarel-Taylor-Scott/llm-gateways-routers-directory/blob/main/main.py
+- Agent Skill: https://github.com/Amarel-Taylor-Scott/llm-gateways-routers-directory/blob/main/SKILL.md
+- Attribution and Prior Art: https://github.com/Amarel-Taylor-Scott/llm-gateways-routers-directory/blob/main/ATTRIBUTION_AND_PRIOR_ART.md
+
+## Ecosystem Links
+
+- Multi-agent budget firewall and router proxy: https://github.com/Amarel-Taylor-Scott/agent-cost-shield-proxy
+- Local Multi-Silo Org Brain (`v0.8.0`, 0-100 analog confidence calibration with 70% default usable floor): https://github.com/Amarel-Taylor-Scott/org-brain-generator
+- Free hosted Multi-Silo Org Brain and Org Grader: https://teleionlabs.com/ | https://app.teleionlabs.com/grader

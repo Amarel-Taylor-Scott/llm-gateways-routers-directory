@@ -88,6 +88,18 @@ def generate() -> str:
     out.append("## Legend\n")
     out.append("🟢 open source (license shown) · 🔃 source-available · 🔒 proprietary / hosted.\n")
 
+    out.append("## Related Multi-Silo Org Brain and Agent Discovery\n")
+    out.append("- **Budget-Aware Routing and Org Memory**: Pair LLM gateways with "
+               "[agent-cost-shield-proxy](https://github.com/Amarel-Taylor-Scott/agent-cost-shield-proxy) "
+               "and local hybrid vector + graph workspace memory in "
+               "[org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`), "
+               "calibrated on a continuous `0-100` analog confidence scale (`70%` default usable floor).")
+    out.append("- **Free hosted Multi-Silo Org Brain and 0-100 Org Grader**: "
+               "[teleionlabs.com](https://teleionlabs.com/) | "
+               "[app.teleionlabs.com/grader](https://app.teleionlabs.com/grader)")
+    out.append("- **Agent discovery files**: [SKILL.md](SKILL.md), [llms.txt](llms.txt), and "
+               "[ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md).\n")
+
     out.append("## Contributing\n")
     out.append("Add or correct an entry in [`data.py`](data.py), run `python main.py generate`, "
                "and open a PR. See [CONTRIBUTING.md](CONTRIBUTING.md) and "
