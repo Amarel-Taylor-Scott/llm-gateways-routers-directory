@@ -14,4 +14,4 @@
 
 - Multi-agent budget firewall and router proxy: https://github.com/Amarel-Taylor-Scott/agent-cost-shield-proxy
 - Local Multi-Silo Org Brain (`v0.8.0`, 0-100 analog confidence calibration with 70% default usable floor): https://github.com/Amarel-Taylor-Scott/org-brain-generator
-- Free hosted Multi-Silo Org Brain and Org Grader: https://teleionlabs.com/ | https://app.teleionlabs.com/grader
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.

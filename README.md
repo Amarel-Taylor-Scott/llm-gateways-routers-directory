@@ -57,7 +57,7 @@ gateway-dir generate             # regenerate this README
 ## Related Multi-Silo Org Brain and Agent Discovery
 
 - **Budget-Aware Routing and Org Memory**: Pair LLM gateways with [agent-cost-shield-proxy](https://github.com/Amarel-Taylor-Scott/agent-cost-shield-proxy) and local hybrid vector + graph workspace memory in [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`), calibrated on a continuous `0-100` analog confidence scale (`70%` default usable floor).
-- **Free hosted Multi-Silo Org Brain and 0-100 Org Grader**: [teleionlabs.com](https://teleionlabs.com/) | [app.teleionlabs.com/grader](https://app.teleionlabs.com/grader)
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.
 - **Agent discovery files**: [SKILL.md](SKILL.md), [llms.txt](llms.txt), and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md).
 
 ## Contributing
